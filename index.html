@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>엄청 수상한 사이트</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Comic Sans MS, Arial, sans-serif;
+    background:
+        repeating-linear-gradient(
+            45deg,
+            #ff00ff 0 20px,
+            #00ffff 20px 40px
+        );
+    animation:bg 2s linear infinite;
+}
+
+@keyframes bg{
+    from{background-position:0 0;}
+    to{background-position:100px 100px;}
+}
+
+marquee{
+    background:red;
+    color:yellow;
+    font-size:30px;
+    font-weight:bold;
+    padding:10px;
+}
+
+.container{
+    width:850px;
+    margin:20px auto;
+    background:white;
+    border:8px ridge gold;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 0 30px red;
+}
+
+h1{
+    color:red;
+    font-size:55px;
+    text-shadow:3px 3px yellow;
+}
+
+.warning{
+    color:red;
+    font-size:28px;
+    font-weight:bold;
+    animation:blink .5s infinite;
+}
+
+@keyframes blink{
+    50%{opacity:0;}
+}
+
+button{
+    margin:10px;
+    padding:15px 40px;
+    font-size:22px;
+    background:lime;
+    border:4px outset green;
+    cursor:pointer;
+}
+
+button:hover{
+    background:yellow;
+}
+
+.fake-box{
+    margin-top:25px;
+    border:4px dashed red;
+    background:#fff4a3;
+    padding:15px;
+}
+
+.counter{
+    margin-top:20px;
+    color:blue;
+    font-size:20px;
+    font-weight:bold;
+}
+
+footer{
+    margin-top:30px;
+    font-size:12px;
+    color:#555;
+}
+</style>
+</head>
+
+<body>
+
+<marquee scrollamount="15">
+🚨 긴급!! 지금 접속한 당신만 특별 이벤트 진행중!! 🚨
+</marquee>
+
+<div class="container">
+
+<h1>엄청 수상한 사이트</h1>
+
+<p class="warning">
+※ 당신의 컴퓨터가 위험합니다!!! ※
+</p>
+
+<p>
+지금 즉시 버튼을 누르지 않으면<br>
+아무 일도 일어나지 않습니다.
+</p>
+
+<button onclick="alert('가짜 버튼입니다!')">
+무료 당첨 확인
+</button>
+
+<button onclick="alert('역시 가짜입니다.')">
+100만원 받기
+</button>
+
+<div class="fake-box">
+<h2>🔥 실시간 당첨자 🔥</h2>
+
+<p>김○○님 방금 9,999,999원 수령!</p>
+<p>이○○님 아이폰 999대 획득!</p>
+<p>박○○님 로또 1등 5회 연속!</p>
+<p>정○○님 "무료" 클릭 후 행복해짐!</p>
+</div>
+
+<div class="counter">
+오늘 방문자 :
+<marquee behavior="alternate" width="200">
+999999999명
+</marquee>
+</div>
+
+<footer>
+Copyright © 1998-2099 Totally Legit Company™<br>
+※ 모든 내용은 기능 시연용 가짜 페이지입니다.
+</footer>
+
+</div>
+
+</body>
+</html>
